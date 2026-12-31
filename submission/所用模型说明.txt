@@ -1,0 +1,6 @@
+代码生成模型名称：deepseek-v4.1-flash
+版本：deepseek-v4.1-flash
+推理强度：默认（本会话未显式设置独立推理强度档位）
+运行环境：DeepSeek Harness 当前会话
+使用工具：Python 3.12、OCP 7.7.2、CadQuery 2.5.2、NumPy、Playwright、Chromium、Three.js r150
+说明：模型通过代码生成参数化 B-rep、STEP、验证脚本、HLR 图纸、渲染与网页；未调用 Blender、外部 CAD 软件或其他模型 API。

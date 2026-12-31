@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CYCLO-RV · 61:1 两级关节减速器 PoC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="stage"></div>
+  <div class="vignette"></div>
+  <header class="top">
+    <div class="brand">
+      <div class="eyebrow">CYCLO—RV <span>/ PROOF OF CONCEPT</span></div>
+      <h1>快转 <em>61</em> 圈，关节走 <em>1</em> 圈。</h1>
+      <p>渐开线行星级 × 摆线针轮级 · 三曲轴 · 双轮 180° 反相</p>
+    </div>
+    <div class="chips">
+      <div class="chip"><b>61 : 1</b><span>总传动比</span></div>
+      <div class="chip"><b>3 × 120°</b><span>曲轴轴线均布</span></div>
+      <div class="chip"><b>30 / 29</b><span>针齿 / 轮瓣</span></div>
+    </div>
+  </header>
+
+  <aside class="legend">
+    <span><i style="--c:#e4a04d"></i>太阳轮 / 输入</span>
+    <span><i style="--c:#a9bfd0"></i>行星轮 + 曲轴</span>
+    <span><i style="--c:#d18a55"></i>两片摆线轮</span>
+    <span><i style="--c:#c9d6da"></i>输出盘</span>
+  </aside>
+
+  <section class="controls">
+    <div class="modes">
+      <button data-mode="product">成品</button>
+      <button data-mode="assembly" class="active">总成</button>
+      <button data-mode="mechanism">机芯</button>
+      <button data-mode="gears">齿轮级</button>
+      <button data-mode="cycloid">摆线级</button>
+    </div>
+    <div class="slider-wrap">
+      <label for="outSlider">输出盘转角 <output id="outVal">0.000°</output></label>
+      <input id="outSlider" type="range" min="0" max="12.4138" step="0.01" value="0">
+    </div>
+    <div class="readout">
+      <div><span>输入轴</span><b id="inTurns">0.000</b><small>圈</small></div>
+      <div><span>内齿圈（浮动）</span><b id="ringTurns">0.000</b><small>圈</small></div>
+      <div><span>曲轴绝对自转</span><b id="crankTurns">0.000</b><small>圈</small></div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <span>CYCLO-RV PoC · OCP 7.7 · Three.js r150</span>
+    <span class="hint">鼠标左键拖动旋转 · 滚轮缩放</span>
+    <span class="note">概念/运动学验证模型，非生产设计 · 一个摆线周期：输出 12.414° = 输入 2.103 圈</span>
+  </footer>
+  <div id="loading">LOADING B-REP MESHES…</div>
+  <script src="assets/three.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
